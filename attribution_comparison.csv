@@ -1,0 +1,5 @@
+channel,first_click,last_click,linear,time_decay
+Google,5000,7000,6000,6500
+Facebook,4000,3000,3500,3200
+Email,2000,2500,2200,2400
+Organic,3000,2800,2900,2950
